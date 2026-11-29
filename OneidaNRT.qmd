@@ -60,7 +60,7 @@ I have gone back and forth via email with OLA leadership, and they have expresse
 
 ![UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background.](images/sodus_dod.jpg){fig-align="center" width="188"}
 
-The initial goal is to build the necessary infrastructure to get the station up and running with a webcam during the 2027 ice-free season, if our fundraising goals are exceeded additional parameters we often measure include:
+The initial goal is to build the necessary infrastructure to get the station up and running with a webcam during the 2027 ice-free season. If our fundraising goals are exceeded additional parameters we often measure include:
 
 ### 1. Webcam
 
@@ -177,9 +177,9 @@ More than 32,000 people follow Oneida Lake Diehards, and more than 17,000 follow
 
 But we don't need everyone.
 
-If a few thousand people who fish, boat, swim, or otherwise enjoy Oneida Lake thought this was worthwhile, **a few dollars per person could get the first platform on the water.**
+If a few hundred people who fish, boat, swim, or otherwise enjoy Oneida Lake thought this was worthwhile, **a few dollars per person could get the first platform on the water.**
 
-And unlike a one-time event or temporary project, the goal would be to create something that could provide useful information **every ice-free season for years to come.**
+And unlike a one-time event or temporary project, the goal would be to create something that could provide useful information **every ice-free season for years to come.** Once the station is established, we may qualify for grant monies to expand the project.
 
 For anglers and boaters, that means having better information about conditions before heading out.
 
