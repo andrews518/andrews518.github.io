@@ -4,17 +4,19 @@ title: "Oneida Buoy Funding"
 
 ![Me and my daughter ice fishing Oneida Lake.](images/oneidaIce.png){fig-align="center" width="225"}
 
-### TL;DR
+## TL;DR
 
-There are currently more than 32,000 followers of the Oneida Lake Diehards Facebook group and more than 17,000 followers of Oneida Lake Anglers. If even a small fraction of the people who enjoy Oneida Lake contributed to the project, we could fund a dedicated monitoring platform on the lake.
+There are currently more than 32,000 followers of the Oneida Lake Diehards Facebook group and more than 17,000 followers of Oneida Lake Anglers. If even a small fraction of the people who enjoy Oneida Lake contributed to this project, we could establish a valuable public resource for the entire community.
 
-The goal is to deploy a buoy for the **2027 ice-free season** that provides publicly available, near-real-time information on **wind, weather, and water temperature**—giving anglers, boaters, swimmers, and other lake users a way to see current conditions before heading to the lake.
+**Our goal is to build on Cornell's existing Oneida Lake monitoring buoy to establish a publicly accessible, near-real-time monitoring platform beginning in the 2027 ice-free season.**
 
-The initial cost to build a basic monitoring buoy is estimated at approximately **\$17,000**. Once the buoy is constructed, annual operating costs would equal approximately **\$15,000 per year,** required for deployment, maintenance, and operation.
+The immediate priority is to install a webcam and establish the telemetry infrastructure needed to make information from the buoy available to the public. We also have the opportunity to incorporate donated meteorological equipment, potentially providing real-time wind and weather information without the expense of purchasing new instruments.
 
-The exciting part is that we aren't starting from scratch. The Upstate Freshwater Institute (UFI) already has experience operating monitoring buoys, some of the necessary infrastructure is already available, and Cornell has expressed support for the concept.
+The exciting part is that we aren't starting from scratch. Cornell is providing access to its existing monitoring buoy, while the Upstate Freshwater Institute (UFI) is contributing equipment, technical expertise, and the infrastructure needed to make the platform operational.
 
-**The immediate goal isn't to build the ultimate monitoring station. It's to get the first buoy on the lake.**
+**The webcam is the first step toward something much bigger: a fully outfitted monitoring station providing valuable information to anglers, boaters, swimmers, researchers, and anyone interested in the health of Oneida Lake.**
+
+The immediate fundraising goal is approximately \$13,600 to cover equipment, construction, installation, operation, and development of the public-facing data interface.
 
 ## Why Oneida Lake?
 
@@ -34,39 +36,45 @@ Given my background and my company's experience with on-lake monitoring and near
 
 The [Upstate Freshwater Institute](https://www.upstatefreshwater.org/) (UFI) already operates several near-real-time [monitoring buoys](https://www.upstatefreshwater.org/data) that provide publicly available information for people recreating on local waterbodies. Our flagship station has been located on [Onondaga Lake](https://www.upstatefreshwater.org/data/onondaga-lake) since 2000, with publicly available data hosted by UFI starting in 2012.
 
-UFI is also currently monitoring four lakes in Allegany and Harriman State Parks, as well as water quality in a western New York stream for research and regulatory projects.
+UFI also monitored four lakes in Allegany and Harriman State Parks, as well as water quality in a western New York stream for research and regulatory projects.
 
-As a result, we already have much of the infrastructure and expertise needed to operate a monitoring buoy. UFI also has several buoys in storage that have been used for previous projects, including physical components and mooring equipment.
+As a result, we already have much of the infrastructure and expertise needed to operate a monitoring buoy. UFI also has a large inventory of equipment in storage that has been used for previous projects. That significantly reduces the cost of getting a new monitoring station onto Oneida Lake.
 
-That significantly reduces the cost of getting a new monitoring buoy onto Oneida Lake.
-
-The primary remaining costs are specialized monitoring equipment that is already committed to other projects for 2027, along with the personnel time required to outfit, deploy, maintain, and retrieve the buoy.
+The primary remaining costs are specialized monitoring equipment, along with the personnel time required to outfit, deploy, maintain, and retrieve the buoy.
 
 ### Existing Support
 
 **Upstate Freshwater Institute**
 
-My current employer is willing to contribute considerable equipment to offset startup costs including the actual buoy hull, mooring system, and critical hardware including the datalogger ("brains") and cellular modem, equaling \~\$6 - 8,000.
+My current employer is willing to contribute considerable equipment to offset startup costs including a weather station, and critical hardware including the datalogger ("brains") and cellular modem, equaling \~\$10,000.
 
 **Cornell**
 
-I visited the field station in July 2026 and spoke with Jim Watkins, the acting director. He expressed his support for the idea, and we are currently in talks about use of the field station docks as a staging area for our operations.
-
-If the project moves forward, Cornell may also be interested in using the buoy for research on Oneida Lake.
+While we are in the early stages of getting this project off the ground, I have spoken with the new director of the Shackleton Point Biological Field Station, and we intend for this to be a collaborative effort between UFI and Cornell. Cornell will provide access to the existing monitoring buoy and UFI will add the necessary equipment to make the platform publicly available in near real-time.
 
 **Oneida Lake Association**
 
-UFI has submitted a formal proposal to OLA for a collaboration to support a buoy and to establish efficient, transparent mechanisms for handling fundraising proceeds. Updates will be posted here as the proposal is reviewed.
+I have gone back and forth via email with OLA leadership, and they have expressed that they will help the project by sharing updates amongst their membership.
 
-## What would the buoy provide?
+## What would the monitoring platform provide?
 
 ![UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background.](images/sodus_dod.jpg){fig-align="center" width="188"}
 
-The initial goal is to provide the information that would be most useful to people using the lake.
+The initial goal is to build the necessary infrastructure to get the station up and running with a webcam during the 2027 ice-free season, if our fundraising goals are exceeded additional parameters we often measure include:
 
-### 1. Wind and weather
+### 1. Webcam
 
-We use all-in-one meteorological stations from [Young](https://www.youngusa.com/product/responseone-pro/) that measure:
+A camera mounted to the buoy would provide another way for people to see lake conditions.
+
+A GoPro and other necessary equipment would cost approximately \$1500. These systems are relatively inexpensive compared with other monitoring equipment. I would like to use fundraising proceeds to fund the installation of a webcam in 2027.
+
+Because of data-transmission limitations, we typically record approximately 15 seconds of video at the top of every hour rather than maintaining a continuous live feed.
+
+An internal compass allows the station to accurately determine wind direction. UFI is willing to donate a station to the project with no equipment cost.
+
+### 2. Wind and weather
+
+We use all-in-one meteorological stations that measure:
 
 - Wind speed
 - Wind direction
@@ -74,17 +82,15 @@ We use all-in-one meteorological stations from [Young](https://www.youngusa.com/
 - Relative humidity
 - Air temperature
 
-An internal compass allows the station to accurately determine wind direction. The initial cost estimate is based on purchase of only this station.
+### 3. Water temperature
 
-### 2. Water temperature
-
-A thermistor chain would provide water temperature at multiple depths. For 2027, we would include a thermistor if funding is sufficient to purchase.
+A thermistor chain would provide water temperature at multiple depths. This would likely be an expansion to the station if there is enough fundraising support.
 
 These can be custom ordered depending on how many sensors are needed. A base model with three sensors costs approximately \$1,500, with additional sensors costing approximately \$350 each.
 
 Water temperature would be useful to anglers and other lake users, while also providing valuable information about the lake's seasonal mixing and stratification to students and researchers.
 
-### 3. Wave conditions
+### 4. Wave conditions
 
 Wave height is considerably more expensive to monitor than wind or temperature.
 
@@ -94,45 +100,16 @@ Another possibility would be to develop a wave model that predicts conditions th
 
 However, developing a reliable model for Oneida Lake would require significant engineering time, and the lake's relatively shallow depth and numerous islands would make the modeling more complicated. For that reason, a dedicated wave sensor is probably a longer-term goal.
 
-### 4. Webcam
-
-A camera mounted to the buoy would provide another way for people to see lake conditions.
-
-A GoPro and the necessary cables would cost approximately \$750. These systems can be somewhat finicky, but they are relatively inexpensive compared with other monitoring equipment.
-
-Because of data-transmission limitations, we typically record approximately 15 seconds of video at the top of every hour rather than maintaining a continuous live feed.
-
 ## What does it cost?
 
-The initial challenge is that **startup costs are considerably higher than the annual cost of keeping the platform operating.**
+Thanks to generous contributions by both UFI and Cornell, the startup costs associated with building the platform are considerably lower than if we had to start from scratch. My goal is to fund raise enough to purchase webcam equipment and cover personnel time necessary to build and operate the station. We intend to raise funds for four categories of work:
 
-For a basic monitoring buoy consisting primarily of a meteorological station, I estimate the initial cost at approximately:
-
-### **\$\~17,000 to build the buoy**
-
-That includes a meteorological station equipment that would still need to be purchased, as well as the personnel time required to build and deploy the system.
-
-Some critical equipment is already available through UFI, which helps reduce the total cost.
-
-- **Datalogger — approximately \$1,600** The datalogger is essentially the brain of the system, collecting and storing the sensor data.
-
-- **Cellular modem + data transmission plan — approximately \$350** Allows the buoy to transmit data back to shore.
-
-- **Buoy hull and moorings — approximately \$3 - 5,000.** UFI Has a number of hulls in our inventory suitable to Oneida Lake.
-
-![Buoy hulls in storage at UFI.](images/orangebuoy.jpg){fig-align="center" width="188"}
-
-Once deployed, I estimate the cost to operate the site at approximately:
-
-### **\$15,000 per season**
-
-That assumes **two days to prep and deploy** the buoy, **one day to retrieve it** at the end of the season, and **three additional trips for maintenance or repairs**. There is also time included to maintain the webpage interface, and time to clean, store and prep the buoy in the off season.
-
-This estimate does not include major purchases of additional sensors directly, however, unused funds beyond what is required for routine maintenance and operation can be carried forward for equipment purchases.
+1.  Webcam equipment including the camera, mounting hardware, antenna, and data transmission plan - \$1,500.
+2.  Expansion of the existing Cornell monitoring buoy including equipment for mounting the new weather station and camera, and personnel time for design and construction - \$6,000.
+3.  Installation and operation of the station on Oneida Lake. Since Cornell already deploys the buoy, this category primarily includes personnel time and replacement equipment costs for trips to the station when equipment failures occur - \$3,600 assuming three to four trips during the season.
+4.  Funds to support designing, building, and maintenance of a web data interface - \$2,500.
 
 ## Where could this lead?
-
-The meteorological station would be only the beginning.
 
 Once a platform is established on the lake, additional sensors could be added as funding and equipment become available.
 
@@ -145,12 +122,6 @@ UFI already operates or has experience with several types of equipment that coul
 - Public interest for recreation
 - Research interest to support lake management decisions
 - Moderate cost, depending on number of sensors (\$1,500 for three sensors plus \$350 per additional sensor)
-
-### Webcam
-
-- Provide on the water view of conditions for recreation
-- Outreach opportunity for community organizations
-- Affordable (\$750 - \$1,000)
 
 ### Wave Data
 
@@ -182,35 +153,17 @@ An underwater camera on Oneida Lake could eventually provide a fascinating long-
 
 ------------------------------------------------------------------------
 
-## Where would the buoy go?
-
-I would aim to place the buoy in the deepest part of Oneida Lake, offshore of Cleveland, NY.
-
-There are two major reasons for this location.
-
-First, it is approximately mid-lake and in open water, making it a reasonable location for monitoring conditions representative of a large portion of the lake.
-
-Second, the deepest part of the lake is particularly valuable from a scientific perspective. UFI is interested in better understanding the lake's mixing regime, and a deep-water monitoring station would provide an opportunity to measure conditions that aren't captured by shoreline observations.
-
-In particular, temperature and dissolved oxygen measurements could help document seasonal stratification and oxygen depletion in the deepest water.
-
-The location would also provide a useful combination of **public information and scientific value**: the same platform that tells someone how windy it is on the lake could also contribute to a long-term record of how Oneida Lake is changing.
-
-While this would be the optimal location, it may be necessary to adjust due to the high volume of boat traffic on the lake. Final location will be decided on a basis of providing valuable information while ensuring public safety.
-
-------------------------------------------------------------------------
-
 ## The goal for 2027
 
 We don't need to build the ultimate Oneida Lake monitoring station on day one.
 
-**If we can get a basic meteorological station onto the lake for the 2027 season, I would consider that a huge success.** Depending on fundraising success, it may only be feasible to build a shore-based station in the first season, then expand onto the water in following years with additional funding support.
+**If we can get the telemetry functional to support the webcam for the 2027 season, I would consider that a huge success.** Since UFI recently acquired a weather station, and depending on fundraising success, we may be able to get the weather station operational as well. I hope to expand our capabilities in following years with additional funding support.
 
 From there, the platform could become something much more valuable over time.
 
 Additional funding could support:
 
-**Weather → Water temperature → Webcam → Waves → Water quality → Research**
+**Webcam → Weather → Water temperature → Waves → Water quality → Research**
 
 The more sensors we can support, the more useful the platform becomes to both the people who enjoy Oneida Lake and the scientists who study it.
 
