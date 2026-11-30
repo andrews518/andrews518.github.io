@@ -36,7 +36,7 @@ Given my background and my company's experience with on-lake monitoring and near
 
 The [Upstate Freshwater Institute](https://www.upstatefreshwater.org/) (UFI) already operates several near-real-time [monitoring buoys](https://www.upstatefreshwater.org/data) that provide publicly available information for people recreating on local waterbodies. Our flagship station has been located on [Onondaga Lake](https://www.upstatefreshwater.org/data/onondaga-lake) since 2000, with publicly available data hosted by UFI starting in 2012.
 
-UFI also monitored four lakes in Allegany and Harriman State Parks, as well as water quality in a western New York stream for research and regulatory projects.
+UFI also recently monitored four lakes in Allegany and Harriman State Parks, as well as water quality in a western New York stream for research and regulatory projects. Last year UFI had a data buoy on Otisco Lake with publicly available weather and water quality data.
 
 As a result, we already have much of the infrastructure and expertise needed to operate a monitoring buoy. UFI also has a large inventory of equipment in storage that has been used for previous projects. That significantly reduces the cost of getting a new monitoring station onto Oneida Lake.
 
@@ -179,7 +179,7 @@ But we don't need everyone.
 
 If a few hundred people who fish, boat, swim, or otherwise enjoy Oneida Lake thought this was worthwhile, **a few dollars per person could get the first platform on the water.**
 
-And unlike a one-time event or temporary project, the goal would be to create something that could provide useful information **every ice-free season for years to come.** Once the station is established, we may qualify for grant monies to expand the project.
+And unlike a one-time event or temporary project, the goal would be to create something that could provide useful information **every ice-free season for years to come,** through both public support by fundraising, and possibly applying for grants to expand the project scope.
 
 For anglers and boaters, that means having better information about conditions before heading out.
 
