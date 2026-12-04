@@ -34,7 +34,7 @@ Given my background and Upstate Freshwater Institute's experience with on-lake m
 
 ## What would the buoy provide?
 
-![UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background.](images/sodus_dod.jpg){alt="UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background." fig-align="center" width="188"}
+![UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background.](images/sodus_dod.jpg){fig-align="center" width="188"}
 
 Our initial fundraising goal is to upgrade the existing Cornell monitoring buoy to include a webcam with near real-time capabilities during the 2027 ice-free season. A camera mounted to the buoy would provide a publicly accessible near real-time video feed of current lake conditions. This effort includes:
 
