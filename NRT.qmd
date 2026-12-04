@@ -1,5 +1,12 @@
 ---
 title: "NRT"
+format:
+  html:
+    toc: false
+    include-in-header:
+      text: |
+       <script data-goatcounter="https://dsandrews.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 ---
 
 ### Near Real Time Environmental Monitoring

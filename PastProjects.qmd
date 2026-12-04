@@ -1,5 +1,12 @@
 ---
 title: "Past Projects"
+format:
+  html:
+    toc: false
+    include-in-header:
+      text: |
+       <script data-goatcounter="https://dsandrews.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 ---
 
 ### [EPA Nine-Element Plans](https://extapps.dec.ny.gov/docs/water_pdf/9efaq17.pdf)
@@ -83,3 +90,4 @@ Utilizing data from the Massachusetts Division of Marine Fisheries Age and Growt
 ![](images/RH_underwater.JPG){fig-align="center" width="300"}
 
 ### 
+
