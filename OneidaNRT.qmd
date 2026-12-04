@@ -129,7 +129,7 @@ We don't need to build the ultimate Oneida Lake monitoring station on day one.
 
 **If we can get the telemetry functional to support the webcam for the 2027 season, I would consider that a huge success.** I hope to expand our capabilities in following years with additional funding support.
 
-Thanks to generous contributions by both UFI and Cornell, the startup costs associated with upgrading the buoy are considerably lower than if we had to start from scratch. Out goal is to raise enough funds to purchase the webcam and cover personnel time necessary to build and operate the buoy. We intend to raise funds for four categories of work:
+Thanks to generous contributions by both UFI and Cornell, the startup costs associated with upgrading the buoy are considerably lower than if we had to start from scratch. Our goal is to raise enough funds to purchase the webcam and cover personnel time necessary to build and operate the buoy. We intend to raise funds for four categories of work:
 
 1.  Webcam equipment including the camera, mounting hardware, antenna, and data transmission plan - \$1,500.
 2.  Upgrade of the existing Cornell monitoring buoy to support additional instrumentation and near real-time capabilities including personnel time for design and construction - \$6,000.
