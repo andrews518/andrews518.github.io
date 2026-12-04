@@ -1,5 +1,12 @@
 ---
 title: "Oneida Buoy Funding"
+format:
+  html:
+    toc: false
+    include-in-header:
+      text: |
+       <script data-goatcounter="https://dsandrews.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 ---
 
 ![Me and my daughter ice fishing Oneida Lake.](images/oneidaIce.png){fig-align="center" width="225"}
