@@ -40,7 +40,7 @@ Our initial fundraising goal is to upgrade the existing Cornell monitoring buoy 
 
 ### 1. Equipment Purchase
 
-A dedicated GoPro camera with all of the necessary equipment mount it on the buoy is relatively inexpensive, coming in around \$1,500, which includes the actual camera, waterproof cables, mounts, battery, solar panels and mounting hardware.
+A dedicated GoPro camera with all of the necessary equipment to mount it on the buoy is relatively inexpensive, coming in around \$1,500, which includes the actual camera, waterproof cables, mounts, battery, solar panels and mounting hardware.
 
 ### 2. Data Transmission Plan
 
@@ -76,7 +76,7 @@ A thermistor chain would provide water temperature at multiple depths viewable i
 
 Wave height is considerably more expensive to monitor than wind or air/water temperature.
 
-One possibility would be to eventually purchase a [Sofar Spotter Buoy](https://www.sofarocean.com/products/spotter), which is specifically designed to measure wave conditions and are relatively affordable (\~\$7,000). UFI currently uses technology that mounts directly to existing buoys, and a specialized instrument that is deployed directly on the lake bottom. Any of these options would depend on funding, since the equipment itself is expensive to start with.
+One possibility would be to eventually purchase a [Sofar Spotter Buoy](https://www.sofarocean.com/products/spotter), specifically designed to measure wave conditions and are relatively affordable (\~\$7,000). UFI currently uses technology that mounts directly to existing buoys, and a specialized instrument that is deployed directly on the lake bottom. Any of these options would depend on funding, since the equipment itself is expensive to start, and would require additional installation and deployment costs.
 
 ### 5. Underwater camera
 
@@ -104,7 +104,7 @@ These are expensive instruments, and I wouldn't expect them to be the first prio
 
 **Upstate Freshwater Institute**
 
-The [Upstate Freshwater Institute](https://www.upstatefreshwater.org/) (UFI) will contribute considerable equipment to offset startup costs including critical hardware such as the datalogger ("brains") and cellular modem, equaling \~\$10,000. UFI already operates several near-real-time [monitoring buoys](https://www.upstatefreshwater.org/data) that provide publicly available information for people recreating on local waterbodies. Our flagship buoy has been located on [Onondaga Lake](https://www.upstatefreshwater.org/data/onondaga-lake) since 2000, with publicly available data hosted by UFI starting in 2012. We operate 3 buoys on [Lake Ontario](https://www.upstatefreshwater.org/data/lake-ontario), that are very popular with recreational lake users including fishermen, scuba divers, and sailing clubs, and provide weather, wave, and video data throughout the year. Last year UFI had a data buoy on Otisco Lake, providing publicly available weather and water quality data, with the data being archived for future projects. We also have a long history of using near real-time systems to gather environmental data for critical regulatory projects, including New York City drinking water reservoirs, and many of the Finger Lakes.
+The [Upstate Freshwater Institute](https://www.upstatefreshwater.org/) (UFI) will contribute considerable equipment to offset startup costs including critical hardware such as the datalogger ("brains") and cellular modem, equaling \~\$10,000. UFI already operates several near-real-time [monitoring buoys](https://www.upstatefreshwater.org/data) that provide publicly available information for people recreating on local waterbodies. Our flagship buoy has been located on [Onondaga Lake](https://www.upstatefreshwater.org/data/onondaga-lake) since 2000, with publicly available data hosted by UFI starting in 2012. We operate 3 buoys on [Lake Ontario](https://www.upstatefreshwater.org/data/lake-ontario), that are very popular with recreational lake users including fishermen, scuba divers, and sailing clubs, and provide weather, wave, and video data throughout the year. Last year UFI had a data buoy on [Otisco Lake](https://www.upstatefreshwater.org/data/otisco-lake), providing publicly available weather and water quality data, with the data being archived for future projects. We also have a long history of using near real-time systems to gather environmental data for critical regulatory projects, including New York City drinking water reservoirs, and many of the Finger Lakes.
 
 As a result of our work, the Upstate Freshwater Institute already has the expertise needed to operate a monitoring buoy, along with a large inventory of equipment in storage that has been used for previous projects. That significantly reduces the cost of getting a near real-time buoy on Oneida Lake. The primary remaining costs are specialized monitoring equipment, along with the personnel time required to outfit, deploy, maintain, and retrieve the buoy.
 
@@ -126,7 +126,7 @@ Thanks to generous contributions by both UFI and Cornell, the startup costs asso
 
 1.  Webcam equipment including the camera, mounting hardware, antenna, and data transmission plan - \$1,500.
 2.  Upgrade of the existing Cornell monitoring buoy to support additional instrumentation and near real-time capabilities including personnel time for design and construction - \$6,000.
-3.  Installation and operation of the station on Oneida Lake. Beyond the build stage, we need time to deploy and maintain the buoy on Oneida Lake. Assuming 3-4 for repairs throughout the season in addition to the deployment and retrieval of the buoy - \$3,600.
+3.  Installation and operation of the station on Oneida Lake. Beyond the build stage, we need time to deploy and maintain the buoy on Oneida Lake. Assuming 3-4 days for repairs throughout the season in addition to the deployment and retrieval of the buoy - \$3,600.
 4.  Funds to support designing, building, and maintenance of a web data interface - \$2,500.
 
 ------------------------------------------------------------------------
@@ -139,7 +139,7 @@ More than 32,000 people follow Oneida Lake Diehards, and more than 17,000 follow
 
 If a few hundred people who fish, boat, swim, or otherwise enjoy Oneida Lake thought this was worthwhile, **a few dollars per person could get the first platform on the water.**
 
-And unlike a one-time event or temporary project, the goal would be to create something that could provide useful information **every ice-free season for years to come,** through both public support by fundraising, and possibly applying for grants to expand the project scope.
+And unlike a one-time event or temporary project, the goal would be to create something that could provide useful information **every ice-free season for years to come,** both through public support by fundraising, and possibly applying for grants to expand the project scope.
 
 For anglers and boaters, that means having better information about conditions before heading out.
 
