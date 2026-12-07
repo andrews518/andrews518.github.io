@@ -9,21 +9,27 @@ format:
         async src="//gc.zgo.at/count.js"></script>
 ---
 
-![Me and my daughter ice fishing Oneida Lake.](images/oneidaIce.png){fig-align="center" width="225"}
+::::: {style="display: flex; justify-content: center; align-items: flex-start; gap: 3rem;"}
+::: {style="flex: 0 1 42%; text-align: center;"}
+![My daughter and I ice fishing on Oneida Lake.](images/oneidaIce.png){style="width: 100%; height: auto; display: block; margin: 0 auto 0.5rem auto;"}
+:::
 
-## TL;DR
+::: {style="flex: 0 1 42%; text-align: center;"}
+![An example of weather data from UFI's monitoring buoy near Oswego, NY on Lake Ontario.](images/Oswego_Met_screengrab.png){style="width: 100%; height: auto; display: block; margin: 0 auto 0.5rem auto;"}
+:::
+:::::
+
+TL;DR
+
+Our immediate goal is to upgrade Cornell's existing Oneida Lake monitoring buoy with a webcam and establish the telemetry infrastructure needed to make information from the buoy available to the public in near real-time. **A camera mounted to the buoy would provide a publicly accessible near real-time video feed of current lake conditions.** From there the station could expand in future years to support collection of other data such as weather and wave conditions, and would be available for outfitting with research instrumentation.
+
+**We hope to raise \$13,600 to fund the construction and installation of the upgraded platform, and create a public data webpage.**
 
 There are currently more than 32,000 followers of the Oneida Lake Diehards Facebook group and more than 17,000 followers of Oneida Lake Anglers. If even a small fraction of the people who enjoy Oneida Lake contributed to this project, we could establish a valuable public resource for the entire community.
-
-**Our goal is to upgrade Cornell's existing Oneida Lake monitoring buoy to establish a publicly accessible, near-real-time monitoring platform beginning in the 2027 ice-free season.**
-
-The immediate goal is to install a webcam and establish the telemetry infrastructure needed to make information from the buoy available to the public. From there the station could expand in future years to support collection of other data such as weather and wave conditions, and would be available for outfitting with research instrumentation.
 
 The exciting part is that we aren't starting from scratch. Cornell is providing access to its existing monitoring equipment, while the Upstate Freshwater Institute (UFI) is contributing equipment, technical expertise, and the infrastructure needed to make the platform operational.
 
 **The webcam is the first step toward something much bigger: a fully outfitted monitoring station providing valuable information to anglers, boaters, swimmers, researchers, and anyone interested in the health of Oneida Lake.**
-
-The immediate fundraising goal is approximately \$13,600 to cover equipment, construction, installation, operation, and development of the public-facing data interface.
 
 ## Why Oneida Lake?
 
@@ -41,7 +47,17 @@ Given my background and Upstate Freshwater Institute's experience with on-lake m
 
 ## What would the buoy provide?
 
-![UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background.](images/sodus_dod.jpg){fig-align="center" width="188"}
+::::: {style="display: flex; justify-content: center; align-items: flex-start; gap: 3rem;"}
+::: {style="flex: 0 1 34%; text-align: center;"}
+![UFI engineer troubleshooting a Lake Ontario buoy, with MET station in background.](images/sodus_dod.jpg){style="width: 100%; height: auto; display: block; margin: 0 auto 0.5rem auto;"}
+:::
+
+::: {style="flex: 0 1 50%; display: flex; flex-direction: column; gap: 1.5rem; text-align: center;"}
+![An example of water temperature data from UFI's monitoring buoy near Oak Orchard, NY on Lake Ontario.](images/Oak_watertemp_screenshot.png){style="width: 100%; height: auto; display: block; margin: 0 auto 0.5rem auto;"}
+
+![An example of wave height data from UFI's monitoring buoy near Oak Orchard, NY on Lake Ontario.](images/Oak_waves_screenshot.png){style="width: 100%; height: auto; display: block; margin: 0 auto 0.5rem auto;"}
+:::
+:::::
 
 Our initial fundraising goal is to upgrade the existing Cornell monitoring buoy to include a webcam with near real-time capabilities during the 2027 ice-free season. A camera mounted to the buoy would provide a publicly accessible near real-time video feed of current lake conditions. This effort includes:
 
