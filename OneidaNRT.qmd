@@ -19,7 +19,7 @@ format:
 :::
 :::::
 
-TL;DR
+## TL;DR
 
 Our immediate goal is to upgrade Cornell's existing Oneida Lake monitoring buoy with a webcam and establish the telemetry infrastructure needed to make information from the buoy available to the public in near real-time. **A camera mounted to the buoy would provide a publicly accessible near real-time video feed of current lake conditions.** From there the station could expand in future years to support collection of other data such as weather and wave conditions, and would be available for outfitting with research instrumentation.
 
